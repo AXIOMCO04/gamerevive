@@ -1,0 +1,12 @@
+*.apk
+*.xapk
+*.ipa
+*.obb
+*.unity3d
+*.assetbundle
+*.dex
+*.so
+captures/
+__pycache__/
+*.pyc
+.env
